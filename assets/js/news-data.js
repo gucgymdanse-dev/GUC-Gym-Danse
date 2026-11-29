@@ -31,7 +31,7 @@ const NEWS = [
   },
 
   {
-    date: "2026-11-01",
+    date: "2026-12-16",
     type: "Vie du club",
     title: "🎃 Halloween : quand la gymnastique rencontre la créativité !",
     summary: "À l’occasion de notre concours de dessin d’Halloween, nos jeunes adhérentes ont laissé libre cours à leur imagination, mêlant gymnastique, sorcières et créatures fantastiques. Découvrez les cinq réalisations de nos artistes en herbe, âgées de 5 à 10 ans. Un grand bravo à Maëline, Sarah, Tasnim, Hamalya et Zoïa pour leur créativité et leur enthousiasme ! 👏",
