@@ -23,7 +23,7 @@ const NEWS = [
     type: "Événement",
     title: "Gala de Noël du GUC Gymnastique & Danse",
     summary: "Venez découvrir les performances de nos gymnastes lors de notre gala de Noël, le jeudi 17 décembre 2026, de 19h à 21h, dans la halle des sports du gymnase de la faculté de médecine de La Tronche. Au programme : gymnastique, danse, émotions et partage ! La soirée se clôturera autour d'un apéritif convivial et participatif, où chacun et chacune est invité·e à apporter quelque chose à partager. Entrée gratuite, ouverte à toutes et tous. Venez nombreux encourager nos gymnastes !",
-    image: "",
+    image: "/assets/images/Divers/GalaNoel2026.png",
     link: "",
     linkLabel: "",
     featured: true,
