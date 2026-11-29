@@ -60,7 +60,7 @@ const NEWS = [
     image: "/assets/images/Stage/STAGE_OCTOBRE_2026.png",
     link: "inscription.html",
     linkLabel: "Contactez nous pour en savoir plus",
-    featured: false,
+    featured: true,
     status: "Inscriptions ouvertes"
   }
 
