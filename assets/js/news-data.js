@@ -16,6 +16,18 @@ Pour ajouter une actualité :
 - status : texte court facultatif
 */
 const NEWS = [
+{
+    date: "2026-11-01",
+    endDate: "2026-11-01",
+    type: "Concours",
+    title: "🎃 Halloween : quand la gymnastique rencontre la créativité !",
+    summary: "À l’occasion de notre concours de dessin d’Halloween, nos jeunes adhérentes ont laissé libre cours à leur imagination, mêlant gymnastique, sorcières et créatures fantastiques. Découvrez les cinq réalisations de nos artistes en herbe, âgées de 5 à 10 ans. Un grand bravo à Maëline, Sarah, Tasnim, Hamalya et Zoïa pour leur créativité et leur enthousiasme ! 👏",
+    image: "/assets/images/Stage/STAGE_OCTOBRE_2026.png",
+    link: "",
+    linkLabel: "",
+    featured: true,
+    status: "Inscriptions ouvertes"
+  }
 
   {
     date: "2026-10-21",
@@ -26,7 +38,7 @@ const NEWS = [
     image: "/assets/images/Stage/STAGE_OCTOBRE_2026.png",
     link: "inscription.html",
     linkLabel: "Contactez nous pour en savoir plus",
-    featured: true,
+    featured: false,
     status: "Inscriptions ouvertes"
   }
 
